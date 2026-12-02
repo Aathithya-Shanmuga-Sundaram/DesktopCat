@@ -23,7 +23,7 @@ She isn't a wallpaper or a looping animation. She has moods, a daily routine, an
 
 Left alone, she wanders, sits, looks around, grooms, yawns, stretches, and eventually curls up for a nap. Move your mouse and she wakes up, stares, and decides whether you're worth chasing.
 
-> Inspired by a certain swashbuckling cat in boots. Hat optional, attitude included.
+> Inspired by Puss in boots.
 
 ---
 

@@ -61,7 +61,6 @@ Left alone, she wanders, sits, looks around, grooms, yawns, stretches, and event
 |---|---|
 | **Click** | Happy hop, meow, or playtime (wakes her if she's asleep) |
 | **Double-click** | Gets petted, and hearts appear |
-| **Click 5 times fast** | Gets annoyed and runs away. You were warned |
 | **Drag** | Picks her up. Let go to fling her |
 | **Right-click** (or tray icon) | Opens the menu |
 | **Left-click tray icon** | Hide or show her |
